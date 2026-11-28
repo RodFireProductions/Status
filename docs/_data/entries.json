@@ -1,6 +1,6 @@
 {
-    "num": 34,
-    "last_color": "blood-alt",
+    "num": 35,
+    "last_color": "blood",
     "list": [
         {
             "id": 1,
@@ -287,6 +287,14 @@
             "date": "2026-04-26",
             "color": "blood-alt",
             "content": "Imagine being a horse frolicking through the fields with your fellow horsies. ",
+            "image": null
+        },
+        {
+            "id": 35,
+            "time": "09:50",
+            "date": "2026-11-28",
+            "color": "blood",
+            "content": "I can't believe the year is almost over. It feels like it's gone by so fast. Just a year of wasted time...",
             "image": null
         }
     ]
